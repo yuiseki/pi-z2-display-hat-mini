@@ -68,7 +68,7 @@ TILE_ENV = {
 TILE_STYLES = [
     "https://tile.openstreetmap.jp/styles/osm-bright-ja/style.json",
     "https://tile.openstreetmap.jp/styles/maptiler-basic-ja/style.json",
-    "https://yuiseki.dev/static/styles/osm-fiord.json",
+    "https://yuiseki.dev/static/styles/osm-liberty.json",
 ]
 TILE_REGIONS = [  # (lat, lon)
     (48.8566, 2.3522),    # Paris
