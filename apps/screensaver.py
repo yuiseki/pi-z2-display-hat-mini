@@ -75,6 +75,14 @@ TILE_REGIONS = [  # (lat, lon)
     (40.7128, -74.0060),  # New York
     (35.6895, 139.6917),  # Tokyo
     (34.3853, 132.4553),  # Hiroshima
+    (41.0082, 28.9784),   # Istanbul
+    (30.0444, 31.2357),   # Cairo
+    (28.6139, 77.2090),   # Delhi
+    (1.3521, 103.8198),   # Singapore
+    (-33.8688, 151.2093), # Sydney
+    (-22.9068, -43.1729), # Rio de Janeiro
+    (-4.4419, 15.2663),   # Kinshasa
+    (64.1466, -21.9426),  # Reykjavik
 ]
 TILE_ZOOM = float(os.environ.get("PI_TILE_ZOOM", 4))           # 広域 (小さいほど広い)
 TILE_SIZE = 120                                                # 正方形タイルの一辺(px)
